@@ -1,0 +1,45 @@
+.articleFooter {
+    display: flex;
+    justify-content: center;
+    gap: 5px
+}
+
+.readButton {
+    border-radius: 50px;
+    background-color: rgb(15, 203, 47);
+    /* border: 2px solid black; */
+    border: None;
+    padding: 2px 10px 2px 10px;
+    color: aliceblue;
+    flex-shrink: 0.5;
+    flex-grow: 0;
+    font-size: 1rem;
+}
+
+.readButton:hover {
+    outline: 2px solid black;
+    -moz-border-left-colors: 10px;
+}
+
+.subscribeButton {
+    border-radius: 50px;
+    background-color: rgb(218, 213, 213);
+    /* border: 2px solid black; */
+    border: None;
+    padding: 7px;
+    color: black;
+}
+
+.subscribeButton:hover {
+    outline: 2px solid black;
+}
+
+.image{
+    float: left;
+    margin: 0 16px 12px 0;
+    width: 200px;
+    height:200px;
+}
+.article{
+    display: flow-root;
+}
