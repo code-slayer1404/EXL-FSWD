@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 32px;
+}
+
+
+#parent {
+    height: 50vh;
+    width: 60vw;
+    background-color: rgba(0, 255, 255, 0.7);
+    font-size: 40px;
+    border: 2px outset black;
+}
+
+#child {
+    height: 50%;
+    width: 50%;
+    background-color: #f01884;
+    font-size: 0.5em;
+    border: 2px outset black;
+}
