@@ -1,0 +1,463 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    background-color: black;
+    color: white;
+    font-family: 'Open-Sans', sans-serif;
+}
+
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    font-size: 1.5em;
+}
+
+
+
+.navbar div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.navbar span:hover{
+    color: white;
+}
+
+.spotify-button {
+    border-radius: 50%;
+}
+
+.home-button {
+    border-radius: 50%;
+}
+
+.search-button {
+    border-radius: 50%;
+}
+
+
+
+
+/* Spotify by lawnchairlauncher
+Source: https://www.svgrepo.com/svg/504908/spotify/
+License: Apache — https://www.svgrepo.com/page/licensing/#Apache
+Author/source link: https://github.com/lawnchairlauncher/lawnicons
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon {
+    display: inline-block;
+    width: 2em;
+    height: 1.75em;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20width%3D%22512px%22%20height%3D%22512px%22%20viewBox%3D%220%200%20192%20192%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20style%3D%22width%3A%20512px%3B%20height%3A%20512px%3B%20color%3A%20rgb(0%2C%200%2C%200)%3B%22%20stroke%3D%22%23000000%22%20stroke-width%3D%223.2640000000000002%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2296%22%20fill%3D%22%23ffffff%22%20strokewidth%3D%220%22%2F%3E%3C%2Fg%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%3C!--%20Uploaded%20to%3A%20SVG%20Repo%2C%20www.svgrepo.com%2C%20Generator%3A%20SVG%20Repo%20Mixer%20Tools%20--%3E%3Cpath%20fill%3D%22%23000000%22%20d%3D%22M24.419%2057.512a6%206%200%201%200%203.162%2011.576L24.42%2057.512Zm5.706%2034.312a6%206%200%200%200%203.421%2011.502l-3.421-11.502Zm5.66%2034.469a6%206%200%201%200%203.817%2011.377l-3.817-11.377Zm105.947%2019.99a6.001%206.001%200%200%200%205.69-10.566l-5.69%2010.566Zm14.797-31.392a6%206%200%201%200%205.53-10.65l-5.53%2010.65Zm14.758-31.384a6%206%200%200%200%205.426-10.704l-5.426%2010.704ZM27.581%2069.087C44.481%2064.472%2062.304%2062%2080.726%2062V50c-19.5%200-38.385%202.615-56.307%207.512l3.162%2011.576Zm5.965%2034.239c14.92-4.438%2030.759-6.828%2047.18-6.828v-12c-17.59%200-34.582%202.56-50.602%207.326l3.422%2011.502Zm6.056%2034.344c12.886-4.324%2026.718-6.674%2041.124-6.674v-12c-15.718%200-30.839%202.565-44.941%207.297l3.817%2011.377Zm41.124-6.674c22.134%200%2042.92%205.547%2061.006%2015.287l5.69-10.566c-19.799-10.662-42.536-16.721-66.696-16.721v12Zm0-34.498c27.404%200%2053.198%206.655%2075.803%2018.393l5.53-10.65c-24.28-12.607-51.967-19.743-81.333-19.743v12Zm0-34.498c32.665%200%2063.454%207.767%2090.561%2021.507l5.426-10.704C147.956%2058.228%20115.311%2050%2080.726%2050v12Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+
+/* Home by Noah Jacobus
+Source: https://www.svgrepo.com/svg/535437/home/
+License: PD — https://www.svgrepo.com/page/licensing/#PD
+Author/source link: https://noahjacob.us/
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon-home {
+    display: inline-block;
+    width: 2em;
+    height: 1.75em;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20width%3D%22512px%22%20height%3D%22512px%22%20viewBox%3D%22-1.6%20-1.6%2019.2%2019.2%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20style%3D%22width%3A%20512px%3B%20height%3A%20512px%3B%20color%3A%20rgb(0%2C%200%2C%200)%3B%22%20stroke%3D%22%23000000%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%3E%3Crect%20x%3D%22-1.6%22%20y%3D%22-1.6%22%20width%3D%2219.2%22%20height%3D%2219.2%22%20rx%3D%229.6%22%20fill%3D%22%23ffffff%22%20strokewidth%3D%220%22%2F%3E%3C%2Fg%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%3C!--%20Uploaded%20to%3A%20SVG%20Repo%2C%20www.svgrepo.com%2C%20Generator%3A%20SVG%20Repo%20Mixer%20Tools%20--%3E%20%3Cpath%20d%3D%22M1%206V15H6V11C6%209.89543%206.89543%209%208%209C9.10457%209%2010%209.89543%2010%2011V15H15V6L8%200L1%206Z%22%20fill%3D%22%23000000%22%2F%3E%20%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+
+.searchbox {
+    display: flex;
+    align-items: center;
+    border-radius: 50px;
+    background-color: rgb(41, 40, 40);
+    padding: 0px 5px;
+}
+
+.searchbox:focus {
+    outline: 2px solid rgb(255, 252, 252);
+}
+
+.searchbar {
+    height: 1.75em;
+    color: white;
+    border: none;
+    outline: none;
+    background-color: inherit;
+
+}
+
+
+.icon-search {
+    display: inline-block;
+    width: 2em;
+    height: 1.75em;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20width%3D%22512px%22%20height%3D%22512px%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20style%3D%22width%3A%20512px%3B%20height%3A%20512px%3B%20color%3A%20rgb(255%2C%20255%2C%20255)%3B%22%20stroke%3D%22%23ffffff%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%2F%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%3C!--%20Uploaded%20to%3A%20SVG%20Repo%2C%20www.svgrepo.com%2C%20Generator%3A%20SVG%20Repo%20Mixer%20Tools%20--%3E%20%3Cpath%20opacity%3D%220.1%22%20d%3D%22M17%2010C17%2013.866%2013.866%2017%2010%2017C6.13401%2017%203%2013.866%203%2010C3%206.13401%206.13401%203%2010%203C13.866%203%2017%206.13401%2017%2010Z%22%20fill%3D%22%23323232%22%2F%3E%20%3Cpath%20d%3D%22M15%2015L21%2021%22%20stroke%3D%22%23323232%22%20stroke-width%3D%220.984%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M17%2010C17%2013.866%2013.866%2017%2010%2017C6.13401%2017%203%2013.866%203%2010C3%206.13401%206.13401%203%2010%203C13.866%203%2017%206.13401%2017%2010Z%22%20stroke%3D%22%23323232%22%20stroke-width%3D%220.984%22%2F%3E%20%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+
+
+/* Folder open by Solar Icons
+Source: https://www.svgrepo.com/svg/524571/folder-open/
+License: CC Attribution — https://www.svgrepo.com/page/licensing/#CC%20Attribution
+Author/source link: https://www.figma.com/community/file/1166831539721848736
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon-browse {
+    display: inline-block;
+    width: 2em;
+    height: 1.75em;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20width%3D%22512px%22%20height%3D%22512px%22%20viewBox%3D%22-2.4%20-2.4%2028.8%2028.8%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20style%3D%22color%3A%20rgb(255%2C%20255%2C%20255)%3B%20width%3A%20512px%3B%20height%3A%20512px%3B%22%20stroke%3D%22%23ffffff%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%2F%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%3C!--%20Uploaded%20to%3A%20SVG%20Repo%2C%20www.svgrepo.com%2C%20Generator%3A%20SVG%20Repo%20Mixer%20Tools%20--%3E%20%3Cpath%20d%3D%22M4%2011.5V5.71231C4%205.05041%204%204.71946%204.05548%204.44379C4.29971%203.23023%205.31225%202.28098%206.60671%202.05201C6.90076%202%207.25377%202%207.9598%202C8.26914%202%208.42381%202%208.57246%202.01303C9.21332%202.06921%209.82122%202.30528%2010.3168%202.69039C10.4317%202.77971%2010.5411%202.88224%2010.7598%203.08731L11.2%203.5C11.8526%204.11183%2012.1789%204.41775%2012.5697%204.62157C12.7844%204.73353%2013.012%204.82195%2013.2483%204.88508C13.6783%205%2014.1398%205%2015.0627%205H15.3617C17.4676%205%2018.5205%205%2019.2049%205.5771C19.2679%205.63018%2019.3278%205.68635%2019.3844%205.74537C20%206.38701%2020%207.37415%2020%209.34843V11.5%22%20stroke%3D%22%23656567%22%20stroke-width%3D%221.5%22%2F%3E%20%3Cpath%20d%3D%22M10%2017H14%22%20stroke%3D%22%23656567%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M3.47674%2017.4839C2.99958%2014.7678%202.761%2013.4097%203.33908%2012.433C3.4866%2012.1838%203.66852%2011.9582%203.87908%2011.7634C4.7042%2011%206.0379%2011%208.7053%2011H15.2947C17.9621%2011%2019.2958%2011%2020.1209%2011.7634C20.3315%2011.9582%2020.5134%2012.1838%2020.6609%2012.433C21.239%2013.4097%2021.0004%2014.7678%2020.5233%2017.4839C20.1798%2019.4391%2020.008%2020.4167%2019.4129%2021.0655C19.2585%2021.2338%2019.0858%2021.383%2018.8982%2021.5101C18.175%2022%2017.2149%2022%2015.2947%2022H8.70531C6.7851%2022%205.825%2022%205.10183%2021.5101C4.9142%2021.383%204.74145%2021.2338%204.58706%2021.0655C3.99198%2020.4167%203.82024%2019.4391%203.47674%2017.4839Z%22%20stroke%3D%22%23656567%22%20stroke-width%3D%221.5%22%2F%3E%20%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.links a {
+    text-decoration: none;
+    color: gray;
+    font-size: 0.75em;
+    font-weight: bold;
+}
+.links a:hover{
+    color: white;
+}
+
+/* Line xl by krystonschwarze
+Source: https://www.svgrepo.com/svg/511043/line-xl/
+License: CC Attribution — https://www.svgrepo.com/page/licensing/#CC%20Attribution
+Author/source link: https://github.com/krystonschwarze/coolicons
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon-separator {
+    display: inline-block;
+    width: 1em;
+    height: 1.75em;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20width%3D%22512px%22%20height%3D%22512px%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20style%3D%22color%3A%20rgb(255%2C%20255%2C%20255)%3B%20width%3A%20512px%3B%20height%3A%20512px%3B%22%20stroke%3D%22%23ffffff%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%2F%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%3C!--%20Uploaded%20to%3A%20SVG%20Repo%2C%20www.svgrepo.com%2C%20Generator%3A%20SVG%20Repo%20Mixer%20Tools%20--%3E%20%3Cg%20id%3D%22Interface%20%2F%20Line_Xl%22%3E%20%3Cpath%20id%3D%22Vector%22%20d%3D%22M12%2021V3%22%20stroke%3D%22%23808080%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%20%3C%2Fg%3E%20%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+
+/* Install option by grommet
+Source: https://www.svgrepo.com/svg/355077/install-option/
+License: Apache — https://www.svgrepo.com/page/licensing/#Apache
+Author/source link: https://github.com/grommet/grommet-icons
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+/* Install option by grommet
+Source: https://www.svgrepo.com/svg/355077/install-option/
+License: Apache — https://www.svgrepo.com/page/licensing/#Apache
+Author/source link: https://github.com/grommet/grommet-icons
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon-download {
+    display: inline-block;
+    width: 2em;
+    height: 1.75em;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20width%3D%22512px%22%20height%3D%22512px%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22%23ffffff%22%20style%3D%22width%3A%20512px%3B%20height%3A%20512px%3B%20color%3A%20rgb(255%2C%20255%2C%20255)%3B%22%20stroke%3D%22%23ffffff%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%2F%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%3C!--%20Uploaded%20to%3A%20SVG%20Repo%2C%20www.svgrepo.com%2C%20Generator%3A%20SVG%20Repo%20Mixer%20Tools%20--%3E%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23666060%22%20stroke-width%3D%222%22%20d%3D%22M12%2C18%20L12%2C8%20L12%2C18%20Z%20M12%2C23%20C18.0751322%2C23%2023%2C18.0751322%2023%2C12%20C23%2C5.92486775%2018.0751322%2C1%2012%2C1%20C5.92486775%2C1%201%2C5.92486775%201%2C12%20C1%2C18.0751322%205.92486775%2C23%2012%2C23%20Z%20M17%2C12%20L12%2C7%20L7%2C12%22%20transform%3D%22matrix(1%200%200%20-1%200%2024)%22%2F%3E%20%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+
+button.download-button {
+    display: flex;
+    align-items: center;
+    border-radius: 0;
+    text-align: center;
+    background-color: inherit;
+    color: gray;
+    border: none;
+    font-size: .7em;
+}
+
+button.signup {
+    border-radius: 0;
+    background-color: inherit;
+    color: gray;
+    border: none;
+    font-size: 0.8em;
+}
+
+button.login {
+    border-radius: 0;
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 5px;
+    width: 90px;
+    border-radius: 50px;
+    font-size: 0.8em;
+}
+
+
+
+
+
+
+.container {
+    display: grid;
+    /* grid-template-columns: 1fr 3fr; */
+    grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+    grid-template-columns: minmax(0, 3.5fr) minmax(0, 12fr) minmax(0,.5fr);
+    column-gap: 10px;
+    width: 100%;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(29, 27, 27);
+    color: white;
+    padding: 0px 20px;
+    min-width: 0px;
+
+}
+
+.header {
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.left-card {
+    padding: 5px 10px;
+    margin-top: 100px;
+    background-color: rgb(42, 37, 37);
+    margin-bottom: 100px;
+    border-radius: 8px;
+}
+
+button.left {
+    border-radius: 0;
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 5px;
+    width: 100px;
+    border-radius: 50px;
+    font-size: 0.8em;
+}
+
+.left h3 {
+    margin-bottom: 15px;
+}
+
+.left button {
+    margin-top: 25px;
+}
+
+.left-footer span {
+    margin-right: 10px;
+}
+
+
+/* Plus by Orchid
+Source: https://www.svgrepo.com/svg/509200/plus/
+License: MIT — https://www.svgrepo.com/page/licensing/#MIT
+Author/source link: https://orchid.software/en/docs/icons/
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon-plus {
+    display: inline-block;
+    /* width: 1.5em; */
+    flex: 0 0 1.5em;
+    height: 1.5em;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20fill%3D%22%23ffffff%22%20width%3D%22512px%22%20height%3D%22512px%22%20viewBox%3D%220%200%2032%2032%22%20version%3D%221.1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20style%3D%22width%3A%20512px%3B%20height%3A%20512px%3B%20color%3A%20rgb(255%2C%20255%2C%20255)%3B%22%20stroke%3D%22%23ffffff%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%23000000%22%20strokewidth%3D%220%22%2F%3E%3C%2Fg%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%3C!--%20Uploaded%20to%3A%20SVG%20Repo%2C%20www.svgrepo.com%2C%20Generator%3A%20SVG%20Repo%20Mixer%20Tools%20--%3E%20%3Cpath%20d%3D%22M16%200c-8.836%200-16%207.163-16%2016s7.163%2016%2016%2016c8.837%200%2016-7.163%2016-16s-7.163-16-16-16zM16%2030.032c-7.72%200-14-6.312-14-14.032s6.28-14%2014-14%2014%206.28%2014%2014-6.28%2014.032-14%2014.032zM23%2015h-6v-6c0-0.552-0.448-1-1-1s-1%200.448-1%201v6h-6c-0.552%200-1%200.448-1%201s0.448%201%201%201h6v6c0%200.552%200.448%201%201%201s1-0.448%201-1v-6h6c0.552%200%201-0.448%201-1s-0.448-1-1-1z%22%2F%3E%20%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+
+/* Plus circle by Catalin Fertu
+Source: https://www.svgrepo.com/svg/522231/plus-circle/
+License: CC Attribution — https://www.svgrepo.com/page/licensing/#CC%20Attribution
+Author/source link: https://dribbble.com/catalinfertu
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon-plus {
+    display: inline-block;
+    width: 1.5em;
+    height: 1.5em;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20width%3D%22512px%22%20height%3D%22512px%22%20viewBox%3D%220%200%2032%2032%22%20version%3D%221.1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20xmlns%3Asketch%3D%22http%3A%2F%2Fwww.bohemiancoding.com%2Fsketch%2Fns%22%20fill%3D%22%23ffffff%22%20style%3D%22color%3A%20rgb(255%2C%20255%2C%20255)%3B%20width%3A%20512px%3B%20height%3A%20512px%3B%22%20stroke%3D%22%23ffffff%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%23919191%22%20strokewidth%3D%220%22%2F%3E%3C%2Fg%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%3C!--%20Uploaded%20to%3A%20SVG%20Repo%2C%20www.svgrepo.com%2C%20Generator%3A%20SVG%20Repo%20Mixer%20Tools%20--%3E%20%3Ctitle%3Eplus-circle%3C%2Ftitle%3E%20%3Cdesc%3ECreated%20with%20Sketch%20Beta.%3C%2Fdesc%3E%20%3Cdefs%3E%20%3C%2Fdefs%3E%20%3Cg%20id%3D%22Page-1%22%20stroke%3D%22none%22%20stroke-width%3D%221%22%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%20sketch%3Atype%3D%22MSPage%22%3E%20%3Cg%20id%3D%22Icon-Set-Filled%22%20sketch%3Atype%3D%22MSLayerGroup%22%20transform%3D%22translate(-466.000000%2C%20-1089.000000)%22%20fill%3D%22%23716f6f%22%3E%20%3Cpath%20d%3D%22M488%2C1106%20L483%2C1106%20L483%2C1111%20C483%2C1111.55%20482.553%2C1112%20482%2C1112%20C481.447%2C1112%20481%2C1111.55%20481%2C1111%20L481%2C1106%20L476%2C1106%20C475.447%2C1106%20475%2C1105.55%20475%2C1105%20C475%2C1104.45%20475.447%2C1104%20476%2C1104%20L481%2C1104%20L481%2C1099%20C481%2C1098.45%20481.447%2C1098%20482%2C1098%20C482.553%2C1098%20483%2C1098.45%20483%2C1099%20L483%2C1104%20L488%2C1104%20C488.553%2C1104%20489%2C1104.45%20489%2C1105%20C489%2C1105.55%20488.553%2C1106%20488%2C1106%20L488%2C1106%20Z%20M482%2C1089%20C473.163%2C1089%20466%2C1096.16%20466%2C1105%20C466%2C1113.84%20473.163%2C1121%20482%2C1121%20C490.837%2C1121%20498%2C1113.84%20498%2C1105%20C498%2C1096.16%20490.837%2C1089%20482%2C1089%20L482%2C1089%20Z%22%20id%3D%22plus-circle%22%20sketch%3Atype%3D%22MSShapeGroup%22%3E%20%3C%2Fpath%3E%20%3C%2Fg%3E%20%3C%2Fg%3E%20%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+
+/* Globe by Orchid
+Source: https://www.svgrepo.com/svg/509124/globe/
+License: MIT — https://www.svgrepo.com/page/licensing/#MIT
+Author/source link: https://orchid.software/en/docs/icons/
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon-language {
+    display: inline-block;
+    width: 2em;
+    height: 2em;
+    margin-right: 8px;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20fill%3D%22%23000000%22%20width%3D%22512px%22%20height%3D%22512px%22%20viewBox%3D%220%200%2032%2032%22%20version%3D%221.1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20style%3D%22width%3A%20512px%3B%20height%3A%20512px%3B%20color%3A%20rgb(0%2C%200%2C%200)%3B%22%20stroke%3D%22%23000000%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%23ffffff%22%20strokewidth%3D%220%22%2F%3E%3C%2Fg%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%3C!--%20Uploaded%20to%3A%20SVG%20Repo%2C%20www.svgrepo.com%2C%20Generator%3A%20SVG%20Repo%20Mixer%20Tools%20--%3E%20%3Cpath%20d%3D%22M32.032%2016c0-8.501-6.677-15.472-15.072-15.969-0.173-0.019-0.346-0.032-0.523-0.032-0.052%200-0.104%200.005-0.156%200.007-0.093-0.002-0.186-0.007-0.281-0.007-8.84%200-16.032%207.178-16.032%2016.001s7.192%2016.001%2016.032%2016.001c0.094%200%200.188-0.006%200.281-0.008%200.052%200.002%200.104%200.008%200.156%200.008%200.176%200%200.349-0.012%200.523-0.032%208.395-0.497%2015.072-7.468%2015.072-15.969zM29.049%2021.151c-0.551-0.16-1.935-0.507-4.377-0.794%200.202-1.381%200.313-2.84%200.313-4.357%200-1.196-0.069-2.354-0.197-3.469%203.094-0.37%204.45-0.835%204.54-0.867l-0.372-1.050c0.695%201.659%201.080%203.478%201.080%205.386%200%201.818-0.352%203.555-0.987%205.151zM8.921%2016c0-1.119%200.074-2.212%200.21-3.263%201.621%200.127%203.561%200.222%205.839%200.243v6.939c-2.219%200.021-4.114%200.111-5.709%200.234-0.22-1.319-0.34-2.715-0.34-4.154zM16.967%202.132c2.452%200.711%204.552%204.115%205.492%208.628-1.512%200.12-3.332%200.209-5.492%200.229v-8.857zM14.971%202.156v8.832c-2.136-0.021-3.965-0.109-5.502-0.226%200.96-4.457%203.076-7.836%205.502-8.606zM14.971%2021.913l0%207.929c-2.263-0.718-4.256-3.705-5.293-7.719%201.492-0.11%203.253-0.189%205.292-0.21zM16.967%2029.868l-0-7.955c2.061%200.020%203.814%200.102%205.288%200.217-1.019%204.067-3%207.076-5.288%207.738zM16.967%2019.92l0-6.939c2.291-0.021%204.218-0.118%205.818-0.25%200.131%201.053%200.203%202.147%200.203%203.268%200%201.442-0.116%202.84-0.329%204.16-1.575-0.128-3.462-0.219-5.692-0.24zM28.588%209.81c-0.302%200.094-1.564%200.453-4.094%200.751-0.564-2.998-1.584-5.561-2.91-7.412%203.048%201.325%205.535%203.697%207.005%206.661zM11.213%202.831c-1.632%201.873-2.963%204.568-3.691%207.754-2.265-0.245-3.623-0.534-4.166-0.665%201.585-3.27%204.407-5.836%207.856-7.088zM2.614%2011.787c0.385%200.104%201.841%200.467%204.549%200.766-0.155%201.107-0.24%202.26-0.24%203.447%200%201.509%200.136%202.96%200.383%204.334-2.325%200.251-3.755%200.552-4.396%200.706-0.607-1.566-0.944-3.264-0.944-5.041%200-1.467%200.228-2.883%200.649-4.213zM3.784%2022.886c0.727-0.154%202.029-0.39%203.956-0.591%200.759%202.803%201.993%205.175%203.473%206.874-3.16-1.148-5.79-3.398-7.429-6.282v0zM21.583%2028.849c1.195-1.665%202.14-3.907%202.728-6.525%201.982%200.227%203.226%200.494%203.853%200.652-1.5%202.596-3.808%204.669-6.581%205.873z%22%2F%3E%20%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+
+button.language {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    padding: 2px 10px;
+    border-radius: 50px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+
+
+
+
+
+.right {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(29, 27, 27);
+    color: white;
+    padding: 5px 20px;
+    overflow: hidden;
+    min-width: 0px;
+}
+
+
+.card-tray {
+    display: flex;
+    gap: 20px;
+    flex: 1 1 800px;
+    /* overflow-x: auto; */
+    /* overflow-x: hidden; */
+    flex-wrap: wrap;
+    height: fit-content;
+    scrollbar-width: thin;
+    margin-bottom: 50px;
+}
+
+.card-upper {
+    flex: 0 0 170px;
+    height: 190px;
+    background-color: black;
+}
+
+.card-cover {
+    /* width: 160px; */
+    height: 150px;
+    background-color: plum;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.cover-top{
+    padding: 5px;
+}
+
+
+.cover-middle {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.img-1 {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    transform: translate(15px, 0px);
+}
+
+.img-2 {
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    border: 2px solid;
+    z-index: 1000;
+}
+
+.img-3 {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    transform: translate(-15px, 0px);
+}
+
+.cover-footer {
+    display: flex;
+    /* text-align: center; */
+    color: black;
+    align-items: center;
+    gap: 10px;
+}
+
+.upper .cover-footer{
+    padding-left: 10px;
+}
+
+
+.lower-head {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+
+
+.cover-mid {
+    padding: 0px 20px;
+    margin-bottom: 5px;
+}
+.cover-mid2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 20px;
+    margin-bottom: 5px;
+}
+
+.cover-mid2 hr{
+    width: 100%;
+    margin: 10px 0px;
+}
+
+
+/* Arrow up right by Dazzle UI
+Source: https://www.svgrepo.com/svg/533642/arrow-up-right/
+License: CC Attribution — https://www.svgrepo.com/page/licensing/#CC%20Attribution
+Author/source link: https://dazzleui.gumroad.com/l/dazzleiconsfree
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon-arrow {
+    display: inline-block;
+    width: 1.5em;
+    height: 1.5em;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20width%3D%22512px%22%20height%3D%22512px%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20style%3D%22width%3A%20512px%3B%20height%3A%20512px%3B%20color%3A%20rgb(255%2C%20255%2C%20255)%3B%22%20stroke%3D%22%23ffffff%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2224%22%20height%3D%2224%22%20rx%3D%220%22%20fill%3D%22%23000000%22%20strokewidth%3D%220%22%2F%3E%3C%2Fg%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%3C!--%20Uploaded%20to%3A%20SVG%20Repo%2C%20www.svgrepo.com%2C%20Generator%3A%20SVG%20Repo%20Mixer%20Tools%20--%3E%20%3Cpath%20d%3D%22M7%2017L17%207M17%207H8M17%207V16%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%20%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+
+
+
+
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+
+/* Arrow left 5 by Ankush Syal
+Source: https://www.svgrepo.com/svg/520523/arrow-left-5/
+License: CC Attribution — https://www.svgrepo.com/page/licensing/#CC%20Attribution
+Author/source link: https://www.figma.com/@syalankush
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon-sidebar {
+    display: inline-block;
+    width: 2em;
+    height: 2em;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20width%3D%22512px%22%20height%3D%22512px%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20style%3D%22width%3A%20512px%3B%20height%3A%20512px%3B%20color%3A%20rgb(255%2C%20255%2C%20255)%3B%22%20stroke%3D%22%23ffffff%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%2F%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%3C!--%20Uploaded%20to%3A%20SVG%20Repo%2C%20www.svgrepo.com%2C%20Generator%3A%20SVG%20Repo%20Mixer%20Tools%20--%3E%20%3Cpath%20d%3D%22M15%207L10%2012L15%2017%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%20%3C%2Fg%3E%3C%2Fsvg%3E");
+}

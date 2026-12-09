@@ -1,0 +1,14 @@
+p{
+    /* text-decoration: underline brown wavy 2px; */
+    text-decoration-line: underline;
+    text-decoration-color: blue;
+    text-decoration-style: dashed;
+    text-decoration-thickness: 2px;
+
+    text-transform: uppercase;
+    text-indent: 50px;
+
+    letter-spacing: 1px;
+    word-spacing: 20px;
+    line-height: 20px;
+}
