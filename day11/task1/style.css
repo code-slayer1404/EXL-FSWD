@@ -1,0 +1,69 @@
+body{
+    background-color: rgb(233, 232, 232);
+}
+/* Food menu by boxicons
+Source: https://www.svgrepo.com/svg/333964/food-menu/
+License: CC Attribution — https://www.svgrepo.com/page/licensing/#CC%20Attribution
+Author/source link: https://github.com/atisawd/boxicons
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon-food {
+    display: inline-block;
+    width: 5em;
+    height: 5em;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22%23000000%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M3%202h2v20H3zm7%204h7v2h-7zm0%204h7v2h-7z%22%2F%3E%3Cpath%20d%3D%22M19%202H6v20h13c1.103%200%202-.897%202-2V4c0-1.103-.897-2-2-2zm0%2018H8V4h11v16z%22%2F%3E%3C%2Fsvg%3E");
+}
+
+
+
+.container{
+    background-color: rgb(255, 255, 255);
+    /* border: 2px solid black; */
+    width: 800px;
+    margin: 0px auto;
+    padding: 5px;
+    border-radius: 12px;
+}
+
+.bottom{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.card{
+    width: 240px;
+    /* border: 2px solid black; */
+}
+
+span.description{
+    display: inline-block;
+    margin-bottom: 10px;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.card img{
+    /* margin-top: 10px; */
+    width: 100%;
+    height: 200px;
+}
+
+.top{
+    text-align: center;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+button{
+    background-color: white;
+    border: 1px solid black;
+    color: black;
+    padding: 10px;
+    border-radius: 8px;
+}
